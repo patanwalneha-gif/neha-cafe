@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Everest & Ember | Alpine Mountain Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">▲</span>
+        <span class="brand-text">
+          <strong>Everest &amp; Ember</strong>
+          <small>Alpine Mountain Cafe</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#menu">Menu</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#booking" class="btn btn-primary nav-cta">Reserve Table</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">2,450m Elevation • Hearth &amp; High Peaks</p>
+        <h1>Where Crisp Mountain Air Meets <em>Warm Hearth</em></h1>
+        <p class="hero-subtitle">
+          Handcrafted sandwiches, smashed avocado toasts, blistered garlic bread,
+          wood-fired sourdough pizzas, and thick alpine shakes overlooking misty ridges.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#booking" class="btn btn-outline">Book a Table</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong>7:30 AM – 10:00 PM</strong>
+            <span>Daily Ridge Hours</span>
+          </div>
+          <div>
+            <strong>Wood-Fired Hearth</strong>
+            <span>Freshly Baked Daily</span>
+          </div>
+          <div>
+            <strong>Panoramic Deck</strong>
+            <span>Heated Mountain Views</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-images">
+          <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+            alt="Misty mountain peaks at sunrise"
+            class="img-main"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80"
+            alt="Warm cozy cafe interior with wooden tables and warm lighting"
+            class="img-secondary"
+          />
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Our Story</p>
+          <h2>Born on the Trail, Grounded by the Ember</h2>
+          <p>
+            High above the valley floor, <strong>Everest &amp; Ember</strong> was built as a
+            sanctuary for trekkers, slow mornings, and unhurried evenings. We pair crisp
+            high-altitude air with comforting food made from honest ingredients.
+          </p>
+          <p>
+            From toasted artisanal loaves and bright green avocado mash to bubbling roasted
+            garlic butter and rich hand-spun shakes, every plate is crafted to warm you
+            from the inside out.
+          </p>
+          <ul class="about-highlights">
+            <li>Small-batch roasted beans &amp; farm-fresh mountain produce</li>
+            <li>Cozy timber dining room plus heated outdoor vista terrace</li>
+            <li>Generous portions designed for hikers, families, and weekend escapes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header center">
+          <p class="eyebrow">What We Offer</p>
+          <h2>Mountain Hospitality &amp; Services</h2>
+          <p>
+            Whether you are stopping in after a morning ridge walk or planning a sunset
+            gathering, our team makes every visit effortless.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-tag">01</span>
+            <h3>Scenic Dine-In &amp; Heated Deck</h3>
+            <p>
+              Settle beside crackling hearth warmth indoors or enjoy crisp valley views on
+              our covered, heated mountain terrace year-round.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-tag">02</span>
+            <h3>Trail Packed Boxes &amp; Takeaway</h3>
+            <p>
+              Heading out on a trek or scenic drive? Order hearty sandwiches, toasts, and
+              shakes packed neatly for the road ahead.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-tag">03</span>
+            <h3>Table &amp; Group Reservations</h3>
+            <p>
+              Reserve tables ahead of time for couples, hiking groups, birthdays, or cozy
+              weekend brunches with zero wait-time stress.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-tag">04</span>
+            <h3>Private Summit Gatherings</h3>
+            <p>
+              Custom pizza spreads, garlic bread platters, and shake flights tailored for
+              intimate celebrations and team retreats.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="section-header center">
+          <p class="eyebrow">Freshly Prepared</p>
+          <h2>The Cafe Menu</h2>
+          <p>
+            Featuring signature sandwiches, smashed avocado toasts, golden garlic bread,
+            wood-fired pizzas, and indulgent shakes.
+          </p>
+        </div>
+
+        <div class="menu-filters" role="tablist" aria-label="Menu Categories">
+          <button type="button" class="filter-btn active" data-category="all">All Items</button>
+          <button type="button" class="filter-btn" data-category="sandwich">Sandwiches</button>
+          <button type="button" class="filter-btn" data-category="avocado">Avocado Toast</button>
+          <button type="button" class="filter-btn" data-category="garlic-bread">Garlic Bread</button>
+          <button type="button" class="filter-btn" data-category="pizza">Pizza</button>
+          <button type="button" class="filter-btn" data-category="shakes">Shakes</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Sandwiches -->
+          <article class="menu-card" data-category="sandwich">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80"
+                alt="Toasted club sandwich layered with fresh greens and cheese"
+              />
+              <span class="category-badge">Sandwich</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Everest Hearth Club Sandwich</h3>
+                <span class="price">$13.50</span>
+              </div>
+              <p>
+                Triple-decker toasted sourdough with smoked turkey or grilled herb chicken,
+                aged cheddar, crisp lettuce, heirloom tomato, and rosemary aioli.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="sandwich">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=800&q=80"
+                alt="Melted grilled panini sandwich on rustic board"
+              />
+              <span class="category-badge">Sandwich</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Alpine Melt &amp; Caramelized Onion</h3>
+                <span class="price">$12.00</span>
+              </div>
+              <p>
+                Pressed country bread stuffed with gruyere, melted provolone, sweet
+                caramelized onions, roasted peppers, and thyme butter.
+              </p>
+            </div>
+          </article>
+
+          <!-- Avocado Toast -->
+          <article class="menu-card" data-category="avocado">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=800&q=80"
+                alt="Smashed avocado toast topped with seeds and chili flakes"
+              />
+              <span class="category-badge">Avocado Toast</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Summit Smashed Avocado Toast</h3>
+                <span class="price">$12.50</span>
+              </div>
+              <p>
+                Thick-cut crusty toast piled high with lemon-kissed smashed avocado,
+                toasted sesame &amp; pumpkin seeds, chili flakes, and micro-herbs.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="avocado">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1603046891726-36de60e7da82?auto=format&fit=crop&w=800&q=80"
+                alt="Avocado toast with cherry tomatoes and poached egg"
+              />
+              <span class="category-badge">Avocado Toast</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Sunrise Ridge Avocado &amp; Egg</h3>
+                <span class="price">$14.00</span>
+              </div>
+              <p>
+                Creamy avocado mash over toasted multigrain, finished with a jammy poached
+                egg, marinated cherry tomatoes, feta crumble, and cracked pepper.
+              </p>
+            </div>
+          </article>
+
+          <!-- Garlic Bread -->
+          <article class="menu-card" data-category="garlic-bread">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?auto=format&fit=crop&w=800&q=80"
+                alt="Golden baked garlic bread slices with herbs"
+              />
+              <span class="category-badge">Garlic Bread</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Roasted Herb &amp; Garlic Bread</h3>
+                <span class="price">$7.50</span>
+              </div>
+              <p>
+                Crisp-edged hearth baguette brushed generously with slow-roasted garlic
+                butter, fresh parsley, oregano, and sea salt flakes.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="garlic-bread">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?auto=format&fit=crop&w=800&q=80"
+                alt="Cheesy melted mozzarella garlic bread pull"
+              />
+              <span class="category-badge">Garlic Bread</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Ember Cheesy Garlic Pull-Apart</h3>
+                <span class="price">$9.25</span>
+              </div>
+              <p>
+                Baked golden and bubbling with garlic herb butter, stretchy mozzarella, and
+                aged parmesan served alongside warm marinara dip.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pizza -->
+          <article class="menu-card" data-category="pizza">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+                alt="Wood-fired margherita pizza with fresh basil leaves"
+              />
+              <span class="category-badge">Pizza</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Classic Hearth Margherita Pizza</h3>
+                <span class="price">$15.50</span>
+              </div>
+              <p>
+                48-hour fermented sourdough crust topped with crushed San Marzano-style
+                tomatoes, fior di latte mozzarella, sweet basil, and extra virgin olive oil.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="pizza">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+                alt="Wood-fired pizza with melted cheese and savory toppings"
+              />
+              <span class="category-badge">Pizza</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Wild Mushroom &amp; Ember Truffle Pizza</h3>
+                <span class="price">$17.50</span>
+              </div>
+              <p>
+                Blistered artisan crust layered with roasted forest mushrooms, smoked
+                mozzarella, thyme, caramelized shallots, and a light truffle drizzle.
+              </p>
+            </div>
+          </article>
+
+          <!-- Shakes -->
+          <article class="menu-card" data-category="shakes">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80"
+                alt="Rich chocolate milkshake with whipped cream"
+              />
+              <span class="category-badge">Shakes</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Dark Cocoa &amp; Ember Shake</h3>
+                <span class="price">$7.95</span>
+              </div>
+              <p>
+                Thick hand-spun Belgian cocoa ice cream shake crowned with whipped
+                cream, dark chocolate shavings, and a pinch of espresso dust.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="shakes">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=800&q=80"
+                alt="Creamy berry milkshake in a tall glass"
+              />
+              <span class="category-badge">Shakes</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Wild Berry &amp; Vanilla Bean Shake</h3>
+                <span class="price">$7.50</span>
+              </div>
+              <p>
+                Velvety Madagascar vanilla bean shake blended with sweet mountain berries
+                and topped with cold cream foam.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section booking-section">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <p class="eyebrow">Table Reservation</p>
+          <h2>Reserve Your Spot at Everest &amp; Ember</h2>
+          <p>
+            Planning a cozy breakfast before a hike, a cheesy pizza dinner, or a group
+            catch-up? Book your table below and receive an instant confirmation message.
+          </p>
+          <div class="booking-perks">
+            <div class="perk-item">
+              <strong>Instant Booking Confirmation</strong>
+              <span>See your reservation summary immediately upon submitting.</span>
+            </div>
+            <div class="perk-item">
+              <strong>Flexible Seating Preferences</strong>
+              <span>Indoor hearth seating or panoramic mountain view deck.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-card">
+          <form id="bookingForm" class="booking-form" novalidate>
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="guests">Number of Guests *</label>
+                <select id="guests" name="guests" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option value="1 Guest">1 Guest</option>
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="3 Guests">3 Guests</option>
+                  <option value="4 Guests">4 Guests</option>
+                  <option value="5 Guests">5 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="7+ Guests (Group)">7+ Guests (Group)</option>
+                </select>
+                <small class="error-msg" id="guestsError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingDate">Reservation Date *</label>
+                <input type="date" id="bookingDate" name="bookingDate" required />
+                <small class="error-msg" id="dateError"></small>
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+1 (555) 234-5678"
+                  required
+                />
+                <small class="error-msg" id="phoneError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email ID *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="guest@example.com"
+                  required
+                />
+                <small class="error-msg" id="emailError"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Special Requests (Optional)</label>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="3"
+                placeholder="Window view, high chair, celebration, or food notes..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Confirm Table Booking
+            </button>
+          </form>
+
+          <!-- Confirmation Message Box -->
+          <div
+            id="bookingConfirmation"
+            class="confirmation-box hidden"
+            role="status"
+            aria-live="polite"
+          >
+            <div class="confirm-badge">Booking Confirmed</div>
+            <h3>We Look Forward to Welcoming You!</h3>
+            <p class="confirm-lead">
+              Your table reservation at <strong>Everest &amp; Ember</strong> has been
+              confirmed with the details below:
+            </p>
+            <dl class="confirm-details" id="confirmationDetails"></dl>
+            <button type="button" class="btn btn-outline" id="newBookingBtn">
+              Book Another Table
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header center">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Visit &amp; Contact Us</h2>
+          <p>
+            Find us along Ridgeview Trailhead—stop by for hot coffee, hearth classics,
+            and mountain hospitality.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Location</h3>
+            <p>418 Summit Ridge Road, High Pine Valley, Elevation 2,450m</p>
+          </div>
+          <div class="contact-card">
+            <h3>Phone &amp; Email</h3>
+            <p>
+              Phone: <a href="tel:+15550194820">+1 (555) 019-4820</a><br />
+              Email: <a href="mailto:hello@everestandember.cafe">hello@everestandember.cafe</a>
+            </p>
+          </div>
+          <div class="contact-card">
+            <h3>Opening Hours</h3>
+            <p>
+              Monday – Sunday: 7:30 AM – 10:00 PM<br />
+              Wood-Fired Kitchen: 11:00 AM – 9:30 PM
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">▲</span>
+        <span class="brand-text">
+          <strong>Everest &amp; Ember</strong>
+          <small>Alpine Mountain Cafe</small>
+        </span>
+      </div>
+      <p>© <span id="year"></span> Everest &amp; Ember Mountain Cafe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
